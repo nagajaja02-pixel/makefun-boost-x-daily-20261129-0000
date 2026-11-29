@@ -60,6 +60,11 @@ for (const address of posts) {
     fail(`${POSTS_FILE} holds an address that is not a plain X status URL: ${String(address)}`);
   }
 }
+// One post of yours per make.fun post: the same address twice would hand in the same
+// post twice and waste one of the 4 slots, so refuse a list that repeats an address.
+if (new Set(posts).size !== posts.length) {
+  fail(`${POSTS_FILE} repeats a post address: each of the up to 4 posts must be a different one`);
+}
 
 // The list checks out: hand it in exactly as written, one file, no extra output.
 mkdirSync(OUTPUT_DIR, { recursive: true });
