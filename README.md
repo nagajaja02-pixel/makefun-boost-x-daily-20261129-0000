@@ -8,13 +8,12 @@ An entry for [make.fun's "Boost make.fun's newest posts on X" bounty](https://ma
 
 ## The posts
 
-3 quotes of my own on X, all from one public account ([@Aurexiox](https://x.com/Aurexiox)), each quoting a different one of [make.fun's newest posts](https://x.com/makefunai), each carrying make.fun / @makefunai and my play code `makefun-pueblo-sauce-goblet` in its own words:
+2 quotes of my own on X, all from one public account ([@Aurexiox](https://x.com/Aurexiox)), each quoting a different one of [make.fun's newest posts](https://x.com/makefunai), each carrying make.fun / @makefunai and my play code `makefun-pueblo-sauce-goblet` in its own words:
 
 1. Snag, built with Claude Code, $30K MRR — https://x.com/Aurexiox/status/2126840974597111934
 2. Frontrun, built with Claude Code, $10K+ MRR — https://x.com/Aurexiox/status/2126841185587327057
-3. "Make the AI judge feel thankful" winners — https://x.com/Aurexiox/status/2126841304638476720
 
-The house reads each post's reposts, quotes and likes through FxTwitter's public read: 2 points per repost, 2 per quote, 1 per like, added up across all 3 posts. Places go by that score; the top 50 share $100.
+The house reads each post's reposts, quotes and likes through FxTwitter's public read: 2 points per repost, 2 per quote, 1 per like, added up across all 2 posts. Places go by that score; the top 50 share $100.
 
 ## The program
 
@@ -29,5 +28,5 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Files
 
 - `main.ts` — the entry program (Node 22)
-- `POSTS.json` — the 3 post addresses handed in
+- `POSTS.json` — the 2 post addresses handed in
 - `LICENSE` — MIT
